@@ -1,0 +1,6 @@
+# Program i jego dane: gotowy exe jest w wydaniach, a profile zawierają numery seryjne monitorów
+/ProfileEkranow.exe
+/profiles.json*
+/log.txt*
+bin/
+obj/
